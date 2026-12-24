@@ -13,8 +13,7 @@
 
 <p align="center">
   Front-end developer behind <b>White Cat Dev</b>.<br/>
-  I build web interfaces with React, Next.js and Tailwind CSS, from first sketch to deployed build.<br/>
-  I care about clean layout, smooth motion and the small details that make a site feel right.
+  I build web interfaces with React, Next.js and Tailwind CSS, from first sketch to deployed build.
 </p>
 
 <p align="center">
@@ -38,7 +37,6 @@
 <p align="center">
   <picture><img src="assets/section-tools.svg" width="100%" alt="Technologies &amp; Tools"/></picture>
 </p>
-<p align="center"><sub>Languages, frameworks and tools I use to design, build and ship.</sub></p>
 
 <p align="center">
   <img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
@@ -101,7 +99,6 @@
 <p align="center">
   <picture><img src="assets/section-design.svg" width="100%" alt="Graphics Design"/></picture>
 </p>
-<p align="center"><sub>Software I use for logos, layout and visual art.</sub></p>
 
 <p align="center">
   <img alt="Adobe Photoshop" src="https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
@@ -114,7 +111,6 @@
 <p align="center">
   <picture><img src="assets/section-learning.svg" width="100%" alt="Learning Tools &amp; Platforms"/></picture>
 </p>
-<p align="center"><sub>Where I practise, study and keep learning.</sub></p>
 
 <p align="center">
   <img alt="freeCodeCamp" src="https://img.shields.io/badge/freeCodeCamp-%230A0A0A.svg?style=for-the-badge&logo=freecodecamp&logoColor=white"/>
@@ -136,7 +132,6 @@
 <p align="center">
   <picture><img src="assets/section-gaming.svg" width="100%" alt="Gaming Platforms and Technologies"/></picture>
 </p>
-<p align="center"><sub>What I play and explore when I step away from the keyboard.</sub></p>
 
 <p align="center">
   <img alt="Steam" src="https://img.shields.io/badge/Steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white"/>
@@ -155,7 +150,6 @@
 <p align="center">
   <picture><img src="assets/section-stats.svg" width="100%" alt="GitHub Stats"/></picture>
 </p>
-<p align="center"><sub>A look at my GitHub activity in numbers.</sub></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mark123jesper&show_icons=true&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14&cache_seconds=1800" width="400" alt="GitHub stats for mark123jesper"/>
@@ -174,10 +168,9 @@
 <p align="center">
   <picture><img src="assets/section-projects.svg" width="100%" alt="Featured Projects"/></picture>
 </p>
-<p align="center"><sub>Selected work, from bootcamp mini-projects to full web apps.</sub></p>
 
 <p align="center">
-  <a href="https://www.whitecatdev.ca/"><picture><img src="assets/showcase-portfolio.svg" width="100%" alt="White Cat Dev — Portfolio v3 at www.whitecatdev.ca. Built with Next.js, TypeScript, Tailwind CSS and Motion."/></picture></a>
+  <a href="https://www.whitecatdev.ca/"><picture><img src="assets/showcase-portfolio.svg" width="100%" alt="White Cat Dev portfolio at www.whitecatdev.ca. Built with Next.js, TypeScript, Tailwind CSS and Motion."/></picture></a>
 </p>
 
 <p align="center">
@@ -205,7 +198,6 @@
 <p align="center">
   <picture><img src="assets/section-trophies.svg" width="100%" alt="Trophies &amp; Achievements"/></picture>
 </p>
-<p align="center"><sub>Milestones collected on my GitHub journey.</sub></p>
 
 <p align="center">
   <img src="https://hacked-github-stat-trophies-mu.vercel.app/?username=mark123jesper&theme=gruvbox&no-frame=true&no-bg=true&column=4&margin-w=12&margin-h=12" alt="Mark Jesper's GitHub trophies"/>
@@ -215,7 +207,6 @@
 <p align="center">
   <picture><img src="assets/section-activity.svg" width="100%" alt="Contribution Activity"/></picture>
 </p>
-<p align="center"><sub>My contribution graph, with a little snake that eats it every day.</sub></p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&name=White+Cat+Dev&animation=sequence" width="700" alt="Contribution overview for mark123jesper"/>
