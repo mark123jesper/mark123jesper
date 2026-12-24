@@ -156,7 +156,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mark123jesper&show_icons=true&include_all_commits=true&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="GitHub stats for mark123jesper"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=mark123jesper&show_icons=true&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14&cache_seconds=1800" width="400" alt="GitHub stats for mark123jesper"/>
   <img src="https://streak-stats.demolab.com/?user=mark123jesper&background=0B111D&border=0B111D&stroke=1E3A45&ring=E8B56A&fire=FF9F43&currStreakNum=FFFFFF&sideNums=5BCDEC&currStreakLabel=E8B56A&sideLabels=C9D5E3&dates=8496AC&hide_border=true&border_radius=14" width="400" alt="GitHub streak stats for mark123jesper"/>
 </p>
 
