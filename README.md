@@ -45,9 +45,9 @@
   <img alt="Sublime Text" src="https://img.shields.io/badge/Sublime%20Text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=white"/>
   <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-%233DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white"/>
   <img alt="Insomnia" src="https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE"/>
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 <p align="center">
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
   <img alt="Markdown" src="https://img.shields.io/badge/Markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white"/>
   <img alt="Python" src="https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white"/>
@@ -55,17 +55,17 @@
   <img alt="Apache" src="https://img.shields.io/badge/Apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white"/>
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
 </p>
 <p align="center">
+  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
   <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white"/>
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
   <img alt="Sass" src="https://img.shields.io/badge/Sass-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=white"/>
-</p>
-<p align="center">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
+</p>
+<p align="center">
   <img alt="React" src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D"/>
@@ -73,9 +73,9 @@
   <img alt="jQuery" src="https://img.shields.io/badge/jQuery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white"/>
   <img alt="ESLint" src="https://img.shields.io/badge/ESLint-%234B3263.svg?style=for-the-badge&logo=eslint&logoColor=white"/>
   <img alt="Babel" src="https://img.shields.io/badge/Babel-%23F9DC3e.svg?style=for-the-badge&logo=babel&logoColor=black"/>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 </p>
 <p align="center">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-%23E10098.svg?style=for-the-badge&logo=graphql&logoColor=white"/>
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-%233FCF8E.svg?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img alt="Vite" src="https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white"/>
@@ -83,9 +83,9 @@
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white"/>
   <img alt="GitLab" src="https://img.shields.io/badge/GitLab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white"/>
   <img alt="Bitbucket" src="https://img.shields.io/badge/Bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white"/>
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
 </p>
 <p align="center">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white"/>
   <img alt="Docker" src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white"/>
@@ -119,6 +119,8 @@
   <img alt="CodePen" src="https://img.shields.io/badge/CodePen-%23000000.svg?style=for-the-badge&logo=codepen&logoColor=white"/>
   <img alt="Codewars" src="https://img.shields.io/badge/Codewars-%23B1361E.svg?style=for-the-badge&logo=codewars&logoColor=white"/>
   <img alt="DataCamp" src="https://img.shields.io/badge/DataCamp-%2305192D.svg?style=for-the-badge&logo=datacamp&logoColor=%2303EF60"/>
+</p>
+<p align="center">
   <img alt="Udemy" src="https://img.shields.io/badge/Udemy-%23A435F0.svg?style=for-the-badge&logo=udemy&logoColor=white"/>
   <img alt="Coursera" src="https://img.shields.io/badge/Coursera-%230056D2.svg?style=for-the-badge&logo=Coursera&logoColor=white"/>
   <img alt="Udacity" src="https://img.shields.io/badge/Udacity-%2302B3E4.svg?style=for-the-badge&logo=udacity&logoColor=white"/>
@@ -152,16 +154,13 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mark123jesper&show_icons=true&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14&cache_seconds=1800" width="400" alt="GitHub stats for mark123jesper"/>
-  <img src="https://streak-stats.demolab.com/?user=mark123jesper&background=0B111D&border=0B111D&stroke=1E3A45&ring=E8B56A&fire=FF9F43&currStreakNum=FFFFFF&sideNums=5BCDEC&currStreakLabel=E8B56A&sideLabels=C9D5E3&dates=8496AC&hide_border=true&border_radius=14" width="424" alt="GitHub streak stats for mark123jesper"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=mark123jesper&show_icons=true&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14&cache_seconds=1800" width="400" alt="GitHub stats for mark123jesper"/>&nbsp;&nbsp;&nbsp;<img src="https://streak-stats.demolab.com/?user=mark123jesper&background=0B111D&border=0B111D&stroke=1E3A45&ring=E8B56A&fire=FF9F43&currStreakNum=FFFFFF&sideNums=5BCDEC&currStreakLabel=E8B56A&sideLabels=C9D5E3&dates=8496AC&hide_border=true&border_radius=14" width="424" alt="GitHub streak stats for mark123jesper"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mark123jesper&layout=compact&langs_count=7&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&hide_border=true&border_radius=14" width="390" alt="Most used languages by mark123jesper"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&utcOffset=8&animation=draw" width="420" alt="Commits by hour of day for mark123jesper"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mark123jesper&layout=compact&langs_count=7&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&hide_border=true&border_radius=14" width="390" alt="Most used languages by mark123jesper"/>&nbsp;&nbsp;&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&utcOffset=8&animation=draw" width="420" alt="Commits by hour of day for mark123jesper"/>
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&animation=draw" width="400" alt="Top languages by repository for mark123jesper"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&animation=draw" width="400" alt="Top languages by commit for mark123jesper"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&animation=draw" width="400" alt="Top languages by repository for mark123jesper"/>&nbsp;&nbsp;&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&animation=draw" width="400" alt="Top languages by commit for mark123jesper"/>
 </p>
 
 <!-- ═══════════════════  FEATURED PROJECTS  ═══════════════════ -->
@@ -174,24 +173,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mark123jesper/laravel-blog"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=laravel-blog&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="laravel-blog — A Blog/Social Site using Vue and PHP/Laravel"/></a>
-  <a href="https://github.com/mark123jesper/mern_mermories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=mern_mermories&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="mern_mermories — MERN stack practice project"/></a>
+  <a href="https://github.com/mark123jesper/laravel-blog"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=laravel-blog&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="laravel-blog — A Blog/Social Site using Vue and PHP/Laravel"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/mark123jesper/react-freecodecamp-course"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-freecodecamp-course&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-freecodecamp-course — React course made by freeCodeCamp"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/mark123jesper/react-stack"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-stack&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-stack — single packaged React-Laravel web application"/></a>
-  <a href="https://github.com/mark123jesper/dot-logix"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=dot-logix&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="dot-logix — second KodeGo Bootcamp mini-project website"/></a>
+  <a href="https://github.com/mark123jesper/mern_mermories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=mern_mermories&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="mern_mermories — MERN stack practice project"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/mark123jesper/react-stack"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-stack&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-stack — single packaged React-Laravel web application"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/mark123jesper/mark123jesper-v1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=mark123jesper-v1&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="mark123jesper-v1 — first version of my portfolio"/></a>
-  <a href="https://github.com/mark123jesper/digi-life-magazine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=digi-life-magazine&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="digi-life-magazine — first KodeGo Bootcamp mini-project website"/></a>
+  <a href="https://github.com/mark123jesper/mark123jesper-v1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=mark123jesper-v1&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="mark123jesper-v1 — first version of my portfolio"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/mark123jesper/PHP-fullstack-training"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=PHP-fullstack-training&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="PHP-fullstack-training — full-stack web development training course"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/mark123jesper/PHP-fullstack-training"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=PHP-fullstack-training&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="PHP-fullstack-training — full-stack web development training course"/></a>
-  <a href="https://github.com/mark123jesper/react-todos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-todos&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-todos — React to-do list practice app"/></a>
+  <a href="https://github.com/mark123jesper/react-todos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-todos&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-todos — React to-do list practice app"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/mark123jesper/react-meetup"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-meetup&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-meetup — React meetup website practice app"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/mark123jesper/react-meetup"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-meetup&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-meetup — React meetup website practice app"/></a>
-  <a href="https://github.com/mark123jesper/nodejs-enrollment"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=nodejs-enrollment&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="nodejs-enrollment — Node, Express and Handlebars bootcamp exercise"/></a>
+  <a href="https://github.com/mark123jesper/nodejs-enrollment"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=nodejs-enrollment&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="nodejs-enrollment — Node, Express and Handlebars bootcamp exercise"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/mark123jesper/react-movie-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-movie-website&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-movie-website — freeCodeCamp React course project, a movie database website"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/mark123jesper/dot-logix"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=dot-logix&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="dot-logix — second KodeGo Bootcamp mini-project website"/></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/mark123jesper/digi-life-magazine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=digi-life-magazine&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="digi-life-magazine — first KodeGo Bootcamp mini-project website"/></a>
 </p>
 
 <!-- ═══════════════════  TROPHIES & ACHIEVEMENTS  ═══════════════════ -->
