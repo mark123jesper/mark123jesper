@@ -162,7 +162,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mark123jesper&layout=compact&langs_count=10&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&hide_border=true&border_radius=14" width="300" alt="Most used languages by mark123jesper"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mark123jesper&theme=github_dark&utcOffset=8" width="340" alt="Commits by hour of day for mark123jesper"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mark123jesper&theme=github_dark&utcOffset=8&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC" width="340" alt="Commits by hour of day for mark123jesper"/>
 </p>
 
 <!-- ═══════════════════  FEATURED PROJECTS  ═══════════════════ -->
@@ -206,7 +206,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mark123jesper&theme=github_dark" width="700" alt="Contribution overview for mark123jesper"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC" width="700" alt="Contribution overview for mark123jesper"/>
 </p>
 
 <p align="center">
