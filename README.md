@@ -1,15 +1,20 @@
-<!-- ═══════════════════════  HERO  ═══════════════════════ -->
+<!-- ═══════════════════════  COVER  ═══════════════════════ -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/83439062/132115677-b1199fd5-0180-4ff4-a51c-6fe5b092b500.gif" width="100%" alt="Mark Jesper Pillerva — GitHub profile banner"/>
+  <picture><img src="assets/banner.svg" width="100%" alt="White Cat Dev — Mark Jesper Pillerva, Front-end Developer. React, Next.js and Tailwind CSS. www.whitecatdev.ca"/></picture>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=30&duration=3200&pause=900&color=03989E&background=00000000&center=true&vCenter=true&width=900&height=44&lines=Hi%2C+I%27m+Mark+Jesper+Pillerva;Front-end+Developer+%C2%B7+React%2C+Next.js+%26+Tailwind+CSS;Passionate+Full-stack+Web+Developer;University+Graduate+Electrical+Engineer;Self-taught+Graphics+Designer" width="100%" alt="Hi, I'm Mark Jesper Pillerva. Front-end Developer · React, Next.js &amp; Tailwind CSS. Passionate Full-stack Web Developer. University Graduate Electrical Engineer. Self-taught Graphics Designer."/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=30&duration=3200&pause=900&color=5BCDEC&background=00000000&center=true&vCenter=true&width=900&height=44&lines=Hi%2C+I%27m+Mark+Jesper+Pillerva;Front-end+Developer+%C2%B7+React%2C+Next.js+%26+Tailwind+CSS;Passionate+Full-stack+Web+Developer;University+Graduate+Electrical+Engineer;Self-taught+Graphics+Designer"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=30&duration=3200&pause=900&color=0B7E87&background=00000000&center=true&vCenter=true&width=900&height=44&lines=Hi%2C+I%27m+Mark+Jesper+Pillerva;Front-end+Developer+%C2%B7+React%2C+Next.js+%26+Tailwind+CSS;Passionate+Full-stack+Web+Developer;University+Graduate+Electrical+Engineer;Self-taught+Graphics+Designer"/>
+    <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=30&duration=3200&pause=900&color=0B7E87&background=00000000&center=true&vCenter=true&width=900&height=44&lines=Hi%2C+I%27m+Mark+Jesper+Pillerva;Front-end+Developer+%C2%B7+React%2C+Next.js+%26+Tailwind+CSS;Passionate+Full-stack+Web+Developer;University+Graduate+Electrical+Engineer;Self-taught+Graphics+Designer" width="100%" alt="Hi, I'm Mark Jesper Pillerva. Front-end Developer · React, Next.js &amp; Tailwind CSS. Passionate Full-stack Web Developer. University Graduate Electrical Engineer. Self-taught Graphics Designer."/>
+  </picture>
 </p>
 
 <p align="center">
   Front-end developer behind <b>White Cat Dev</b>.<br/>
-  I build web interfaces with React, Next.js and Tailwind CSS, from first sketch to deployed build.
+  I build web interfaces with React, Next.js and Tailwind CSS, from first sketch to deployed build.<br/>
+  I care about clean layout, smooth motion and the small details that make a site feel right.
 </p>
 
 <p align="center">
@@ -22,14 +27,18 @@
 </p>
 
 <p align="center">
+  <picture><img src="assets/what-i-do.svg" width="100%" alt="What I do: Front-end (React, Next.js, Tailwind CSS), Full-stack (Laravel, Node.js, Express), Design (Figma, Photoshop, Illustrator) and Engineering (B.S. Electrical Engineering)."/></picture>
+</p>
+
+<p align="center">
   <picture><img src="assets/divider.svg" width="100%" alt=""/></picture>
 </p>
 
 <!-- ═══════════════════  TECH STACK & TOOLS  ═══════════════════ -->
-<details open>
-<summary><picture><img src="assets/section-tools.svg" width="100%" alt="Technologies &amp; Tools"/></picture></summary>
-
-<br/>
+<p align="center">
+  <picture><img src="assets/section-tools.svg" width="100%" alt="Technologies &amp; Tools"/></picture>
+</p>
+<p align="center"><sub>Languages, frameworks and tools I use to design, build and ship.</sub></p>
 
 <p align="center">
   <img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
@@ -88,13 +97,11 @@
   <img alt="Firebase" src="https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white"/>
 </p>
 
-</details>
-
 <!-- ═══════════════════  GRAPHICS DESIGN  ═══════════════════ -->
-<details>
-<summary><picture><img src="assets/section-design.svg" width="100%" alt="Graphics Design"/></picture></summary>
-
-<br/>
+<p align="center">
+  <picture><img src="assets/section-design.svg" width="100%" alt="Graphics Design"/></picture>
+</p>
+<p align="center"><sub>Software I use for logos, layout and visual art.</sub></p>
 
 <p align="center">
   <img alt="Adobe Photoshop" src="https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
@@ -103,13 +110,11 @@
   <img alt="Figma" src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"/>
 </p>
 
-</details>
-
-<!-- ═══════════════  LEARNING TOOLS & PLATFORMS  ═══════════════ -->
-<details>
-<summary><picture><img src="assets/section-learning.svg" width="100%" alt="Learning Tools &amp; Platforms"/></picture></summary>
-
-<br/>
+<!-- ═══════════════════  LEARNING TOOLS & PLATFORMS  ═══════════════════ -->
+<p align="center">
+  <picture><img src="assets/section-learning.svg" width="100%" alt="Learning Tools &amp; Platforms"/></picture>
+</p>
+<p align="center"><sub>Where I practise, study and keep learning.</sub></p>
 
 <p align="center">
   <img alt="freeCodeCamp" src="https://img.shields.io/badge/freeCodeCamp-%230A0A0A.svg?style=for-the-badge&logo=freecodecamp&logoColor=white"/>
@@ -127,13 +132,11 @@
   <img alt="Quora" src="https://img.shields.io/badge/Quora-%23B92B27.svg?style=for-the-badge&logo=Quora&logoColor=white"/>
 </p>
 
-</details>
-
-<!-- ═══════════════  GAMING PLATFORMS & TECHNOLOGIES  ═══════════════ -->
-<details>
-<summary><picture><img src="assets/section-gaming.svg" width="100%" alt="Gaming Platforms and Technologies"/></picture></summary>
-
-<br/>
+<!-- ═══════════════════  GAMING PLATFORMS & TECHNOLOGIES  ═══════════════════ -->
+<p align="center">
+  <picture><img src="assets/section-gaming.svg" width="100%" alt="Gaming Platforms and Technologies"/></picture>
+</p>
+<p align="center"><sub>What I play and explore when I step away from the keyboard.</sub></p>
 
 <p align="center">
   <img alt="Steam" src="https://img.shields.io/badge/Steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white"/>
@@ -144,8 +147,6 @@
   <img alt="Google Play" src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=google-play&logoColor=white"/>
 </p>
 
-</details>
-
 <p align="center">
   <picture><img src="assets/divider.svg" width="100%" alt=""/></picture>
 </p>
@@ -154,20 +155,29 @@
 <p align="center">
   <picture><img src="assets/section-stats.svg" width="100%" alt="GitHub Stats"/></picture>
 </p>
+<p align="center"><sub>A look at my GitHub activity in numbers.</sub></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mark123jesper&show_icons=true&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14&cache_seconds=1800" width="400" alt="GitHub stats for mark123jesper"/>
-  <img src="https://streak-stats.demolab.com/?user=mark123jesper&background=0B111D&border=0B111D&stroke=1E3A45&ring=E8B56A&fire=FF9F43&currStreakNum=FFFFFF&sideNums=5BCDEC&currStreakLabel=E8B56A&sideLabels=C9D5E3&dates=8496AC&hide_border=true&border_radius=14" width="400" alt="GitHub streak stats for mark123jesper"/>
+  <img src="https://streak-stats.demolab.com/?user=mark123jesper&background=0B111D&border=0B111D&stroke=1E3A45&ring=E8B56A&fire=FF9F43&currStreakNum=FFFFFF&sideNums=5BCDEC&currStreakLabel=E8B56A&sideLabels=C9D5E3&dates=8496AC&hide_border=true&border_radius=14" width="424" alt="GitHub streak stats for mark123jesper"/>
 </p>
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mark123jesper&layout=compact&langs_count=10&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&hide_border=true&border_radius=14" width="300" alt="Most used languages by mark123jesper"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mark123jesper&theme=github_dark&utcOffset=8&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC" width="340" alt="Commits by hour of day for mark123jesper"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mark123jesper&layout=compact&langs_count=7&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&hide_border=true&border_radius=14" width="390" alt="Most used languages by mark123jesper"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&utcOffset=8&animation=draw" width="420" alt="Commits by hour of day for mark123jesper"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&animation=draw" width="400" alt="Top languages by repository for mark123jesper"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&animation=draw" width="400" alt="Top languages by commit for mark123jesper"/>
 </p>
 
 <!-- ═══════════════════  FEATURED PROJECTS  ═══════════════════ -->
 <p align="center">
   <picture><img src="assets/section-projects.svg" width="100%" alt="Featured Projects"/></picture>
+</p>
+<p align="center"><sub>Selected work, from bootcamp mini-projects to full web apps.</sub></p>
+
+<p align="center">
+  <a href="https://www.whitecatdev.ca/"><picture><img src="assets/showcase-portfolio.svg" width="100%" alt="White Cat Dev — Portfolio v3 at www.whitecatdev.ca. Built with Next.js, TypeScript, Tailwind CSS and Motion."/></picture></a>
 </p>
 
 <p align="center">
@@ -175,7 +185,7 @@
   <a href="https://github.com/mark123jesper/mern_mermories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=mern_mermories&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="mern_mermories — MERN stack practice project"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/mark123jesper/portfolio-v3-beta"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=portfolio-v3-beta&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="portfolio-v3-beta — the current whitecatdev.ca portfolio"/></a>
+  <a href="https://github.com/mark123jesper/react-stack"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-stack&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-stack — single packaged React-Laravel web application"/></a>
   <a href="https://github.com/mark123jesper/dot-logix"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=dot-logix&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="dot-logix — second KodeGo Bootcamp mini-project website"/></a>
 </p>
 <p align="center">
@@ -188,25 +198,27 @@
 </p>
 <p align="center">
   <a href="https://github.com/mark123jesper/react-meetup"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=react-meetup&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="react-meetup — React meetup website practice app"/></a>
-  <a href="https://github.com/mark123jesper/codewars-solutions"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=codewars-solutions&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="codewars-solutions — my Codewars solutions"/></a>
+  <a href="https://github.com/mark123jesper/nodejs-enrollment"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mark123jesper&repo=nodejs-enrollment&bg_color=0B111D&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&hide_border=true&border_radius=14" width="400" alt="nodejs-enrollment — Node, Express and Handlebars bootcamp exercise"/></a>
 </p>
 
 <!-- ═══════════════════  TROPHIES & ACHIEVEMENTS  ═══════════════════ -->
 <p align="center">
   <picture><img src="assets/section-trophies.svg" width="100%" alt="Trophies &amp; Achievements"/></picture>
 </p>
+<p align="center"><sub>Milestones collected on my GitHub journey.</sub></p>
 
 <p align="center">
-  <img src="https://hacked-github-stat-trophies-mu.vercel.app/?username=mark123jesper&theme=gruvbox&no-frame=true&no-bg=true&column=5&margin-w=14&margin-h=10" alt="Mark Jesper's GitHub trophies"/>
+  <img src="https://hacked-github-stat-trophies-mu.vercel.app/?username=mark123jesper&theme=gruvbox&no-frame=true&no-bg=true&column=4&margin-w=12&margin-h=12" alt="Mark Jesper's GitHub trophies"/>
 </p>
 
 <!-- ═══════════════════  CONTRIBUTION ACTIVITY  ═══════════════════ -->
 <p align="center">
   <picture><img src="assets/section-activity.svg" width="100%" alt="Contribution Activity"/></picture>
 </p>
+<p align="center"><sub>My contribution graph, with a little snake that eats it every day.</sub></p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC" width="700" alt="Contribution overview for mark123jesper"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mark123jesper&theme=github_dark&bg_color=0B111D&border_color=1E3A45&title_color=E8B56A&text_color=C9D5E3&icon_color=2CC5CC&chart_color=2CC5CC&name=White+Cat+Dev&animation=sequence" width="700" alt="Contribution overview for mark123jesper"/>
 </p>
 
 <p align="center">
@@ -226,20 +238,17 @@
   <picture><img src="assets/section-connect.svg" width="100%" alt="Let's Connect"/></picture>
 </p>
 
-<p align="center"><em>I love connecting with people so if you want to say hi, I'll be more happy to meet you!</em></p>
+<p align="center"><em>I love connecting with people. If you want to say hi, I will be happy to meet you!</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mark123jesper/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/mark123jesper"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://twitter.com/shironekomaru69"><img alt="X (Twitter)" src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="https://www.facebook.com/whitecatdev"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"/></a>
 </p>
 <p align="center">
+  <a href="https://www.facebook.com/whitecatdev"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"/></a>
   <a href="mailto:whitecat123dev@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.whitecatdev.ca/"><img alt="Portfolio — whitecatdev.ca" src="https://img.shields.io/badge/Portfolio-whitecatdev.ca-E8B56A?style=for-the-badge&logo=googlechrome&logoColor=0B111D"/></a>
-  <img alt="Slack" src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white"/>
-  <img alt="Discord" src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white"/>
-  <img alt="Reddit" src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white"/>
 </p>
 
 <p align="center">
